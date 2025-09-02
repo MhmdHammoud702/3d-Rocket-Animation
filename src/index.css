@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+:root{
+  --primary: #351858;
+  --secondary: #f21b74;
+}
+
+
+@keyframes rocketMove {
+  0% {
+    transform: rotate(-2deg) translate(0, 0);
+  }
+  100% {
+    transform: rotate(2deg) translate(50px, 30px);
+  }
+}
+
+.animate-rocket {
+  animation: rocketMove 2s linear infinite alternate;
+}
+
